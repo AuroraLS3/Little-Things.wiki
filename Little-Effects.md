@@ -23,13 +23,13 @@ Effects:
 
 Optional variables have a default value if they are not specified.
 
-Variable | Optional | Default value | Description
+Variable | Required | Default value | Description
 -- | -- | -- | --
-Length | Yes | 7 | How many seconds the effect should last. Some potion effects require longer duration for some reason.
-Strength | Yes | 1 | Level of the potion effect.
-Permission | Yes | *none* | Permission required to be affected by this effect, can be any permission
-Effects | No |  | List of names of the Potion Effects to apply. [See names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
-Blocks | No |  | List of names of the Block materials to apply the effect nearby. [See names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+Length | No | 7 | How many seconds the effect should last. Some potion effects require longer duration for some reason.
+Strength | No | 1 | Level of the potion effect.
+Permission | No | *none* | Permission required to be affected by this effect, can be any permission
+Effects | **Yes** |  | List of names of the Potion Effects to apply. [See names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
+Blocks | **Yes** |  | List of names of the Block materials to apply the effect nearby. [See names here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 If an effect has invalid Effect or Block names a warning is displayed on the console and the effect is not loaded.
 
